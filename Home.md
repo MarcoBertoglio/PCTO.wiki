@@ -1,5 +1,6 @@
 ### **Presentazione dettagliata del progetto di PCTO**
 
+
 -*descrizione del progetto:*
 
 il nostro progetto prevede un oggetto che si muove tramite lo spostamento di un colore che viene rilevato dalla fotocamera del pc, questo oggetto deve passare in mezzo a due ostacoli(i punteggi verranno conteggiati in base a quanti secondi il giocatore riesce a trascorrere senza perdere, il tempo migliore verrà conservato finche non viene battuto) se si tocca l'ostacolo si perde e verranno forniti il punteggio fatto in quella partita e il record. Una volta che si supera un certo punteggio la velocita aumenterà e di conseguenza anche la difficoltà. Una volta che si perde ci sono due pulsanti che permettono di riiniziare la partita oppure di uscire dalla partita e chiudere il gioco. L'oggetto che subisce gli spostamenti è l'icona del Coronavirus che deve passare in mezzo a degli ostacoli che sono le fialette del vaccino. 
