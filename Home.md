@@ -22,7 +22,10 @@ Le possibili applicazioni del progetto potrebbero essere: la riabilitazione di p
 Per creare questo videogioco, abbiamo utilizzato python come linguaggio di scrittura del codice e abbiamo dovuto importare delle librerie come pygame e opencv; pygame è una libreria progettata appunto per la scrittura di giochi mentre opencv è una libreria software che, tramite una videocamera, riconosce un colore e in base ai suoi movimenti, l'oggetto del nostro videogioco si sposterà a sua volta.
 
 -*Descrizione delle fasi di creazioni del progetto:*
-The first step for the creation of the video game was the creation of the groups, it may seem like a joke but in my opinion it is the most important step.
-After having created the working group of professional experts in computer science and medicine, they proposed some basic ideas following an explanation with which we started to create the project.
-We have divided the work in two parts, the work based on graphics and the one based on the creation of the basic code.
-Usually two guys took care of the graphics and the remaining three of the basic code, and as we went  on we added pieces of code, we perfected it until it became what it is now it was a very nice experience, I would say productive, as we improved our coding skills in just two weeks. We hope to have the opportunity to participate again in a similar experience. special thanks from IPRINTFive.
+The first step in the creation of the video game was the creation of the groups, it may seem like a joke but in our opinion it is the most important step.
+After creating the working group, some professionals expert in computer science and medicine proposed some basic ideas following an explanation with which the project began.
+We have divided the work into two parts, the work based on graphics and the work based on creating the code base, usually two guys took care of the
+graphics and the remaining three of the core code, and as we went along, we added bits of code, refined it until it became what it is now.
+it was a very nice experience, we would say productive, as we improved our coding skills in just two weeks. 
+We hope to have the opportunity to participate in a similar experience again. 
+special thanks from IPRINTFive
