@@ -15,13 +15,16 @@ Per l'implementazione di questo lavoro sono state utilizzate immagini senza copy
 
 
 -*Obbiettivi del progetto:*
+
 Il nostro progetto ha l’obiettivo di potenziare gli arti superiori di persone che hanno problemi motori o che iniziano a presentare i primi sintomi di una forma di sclerosi multipla.
 Le possibili applicazioni del progetto potrebbero essere: la riabilitazione di persone operate agli arti superiori o che presentano la sclerosi multipla in modo da aiutarli muovere più fluidamente gli arti utilizzando un gioco che può anche divertire e non solo servire per la riabilitazione.
 
 -*Descrizione amichevole delle tecnologie applicate:*
+
 Per creare questo videogioco, abbiamo utilizzato python come linguaggio di scrittura del codice e abbiamo dovuto importare delle librerie come pygame e opencv; pygame è una libreria progettata appunto per la scrittura di giochi mentre opencv è una libreria software che, tramite una videocamera, riconosce un colore e in base ai suoi movimenti, l'oggetto del nostro videogioco si sposterà a sua volta.
 
 -*Descrizione delle fasi di creazioni del progetto:*
+
 The first step in the creation of the video game was the creation of the groups, it may seem like a joke but in our opinion it is the most important step.
 After creating the working group, some professionals expert in computer science and medicine proposed some basic ideas following an explanation with which the project began.
 We have divided the work into two parts, the work based on graphics and the work based on creating the code base, usually two guys took care of the
