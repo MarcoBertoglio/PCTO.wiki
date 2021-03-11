@@ -23,7 +23,7 @@ Bertoglio and Galliano have provided for the creation from scratch of the code f
 Our project aims to strengthen the upper limbs of people who have motor problems or who are beginning to show the first symptoms of a form of multiple sclerosis.
 The possible applications of the project could be: the rehabilitation of people operated on the upper limbs or who have multiple sclerosis in order to help them move their limbs more smoothly using a game that can also be fun and not just serve for rehabilitation.
 
-4. ***Friendly description of applied technologies:***
+4. ***Friendly description of the used technologies.***
 
 To create this video game, we used python as the code writing language and we had to import libraries like pygame and opencv; pygame is a library designed specifically for writing games while opencv is a software library that, through a video camera, recognizes a color and based on its movements, the object of our video game will move in turn.
 
