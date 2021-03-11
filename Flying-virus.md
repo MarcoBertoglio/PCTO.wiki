@@ -1,33 +1,33 @@
-# **Presentazione dettagliata del progetto di PCTO**
+# **Detailed presentation of the PCTO project**
 
 
 
 
-1. ***Descrizione del progetto:***
+1. ***Description of the project:***
 
-il nostro progetto prevede un oggetto che si muove tramite lo spostamento di un colore che viene rilevato dalla fotocamera del pc, questo oggetto deve passare in mezzo a due ostacoli(i punteggi verranno conteggiati in base a quanti secondi il giocatore riesce a trascorrere senza perdere, il tempo migliore verrà conservato finche non viene battuto) se si tocca l'ostacolo si perde e verranno forniti il punteggio fatto in quella partita e il record. Una volta che si supera un certo punteggio la velocita aumenterà e di conseguenza anche la difficoltà. Una volta che si perde ci sono due pulsanti che permettono di riiniziare la partita oppure di uscire dalla partita e chiudere il gioco. L'oggetto che subisce gli spostamenti è l'icona del Coronavirus che deve passare in mezzo a degli ostacoli che sono le fialette del vaccino. 
-L'esperienza di stage all'interno del nostro gruppo è stata gestita in modo corretto, giudizioso e rigoroso come se ci fossi trovati in un contesto aziendale e avessimo dovuto lavorare in gruppo e suddividerci i lavori. La suddivisione dei lavori è stata omogenea anche se a volte questa omogeneità non era ben definita perché ci si dava un aiuto tra membri dello stesso gruppo. Questo progetto è stato portato a termine grazie  all'intervento di persone qualificate ed esperte in questi campi dell'informatica, tutte facente parte dell'IIT.
-Per l'implementazione di questo lavoro sono state utilizzate immagini senza copyright o disegnate direttamente dal gruppo.
+our project involves an object that moves by moving a color that is detected by the PC camera, this object must pass between two obstacles (the scores will be counted based on how many seconds the player manages to pass without losing, the best time will be kept until it is beaten) if you touch the obstacle you will lose and the score made in that game and the record will be provided. Once you pass a certain score the speed will increase and consequently the difficulty as well. Once you lose there are two buttons that allow you to restart the game or to exit the game and close the game. The object that undergoes the displacements is the icon of the Coronavirus that must pass through the obstacles that are the vials of the vaccine.
+The internship experience within our group was managed in a correct, judicious and rigorous way as if we were in a business context and we had to work in a group and divide up the jobs. The subdivision of the works was homogeneous even if at times this homogeneity was not well defined because help was given between members of the same group. This project was completed thanks to the intervention of qualified and experienced people in these fields of information technology, all part of the IIT.
+For the implementation of this work images without copyright or drawn directly by the group were used.
 
 ![alt-text](https://github.com/MarcoBertoglio/PCTO/blob/main/base.png "Base")
 ![alt-text](https://github.com/MarcoBertoglio/PCTO/blob/main/sfondo1.png "Sfondo")
 ![alt-text](https://github.com/MarcoBertoglio/PCTO/blob/main/vacine.png "Vaccino")
 ![alt-text](https://github.com/MarcoBertoglio/PCTO/blob/main/virus.png "Virus")
 
-2. ***Descrizione del team e dei ruoli:***
+2. ***Description of the team and roles:***
 
-Bertoglio e Galliano hanno provveduto alla creazione da zero del codice per la grafica, con l'iclusione delle varie immagini ed implementazione/perfezionamento con l'aiuto di Lleshaj, Roccaro e Gazzera, loro hanno lavorato di più rispetto a Bertoglio e Galliano (che hanno lavorato di più sulla grafica) su opencv e hanno studiato come funzionasse, cosa facesse e come integrarlo su pygame, in seguito anche Bertoglio e Galliano hanno dato il loro contributo ad analizzare comprendere opencv per la riuscita del progetto.
+Bertoglio and Galliano have provided for the creation from scratch of the code for the graphics, with the inclusion of the various images and implementation / improvement with the help of Lleshaj, Roccaro and Gazzera, they have worked more than Bertoglio and Galliano (who have worked more on graphics) on opencv and studied how it worked, what it did and how to integrate it on pygame, later Bertoglio and Galliano also gave their contribution to analyzing and understanding opencv for the success of the project.
 
-3. ***Obbiettivi del progetto:***
+3. ***Objectives of the project:***
 
-Il nostro progetto ha l’obiettivo di potenziare gli arti superiori di persone che hanno problemi motori o che iniziano a presentare i primi sintomi di una forma di sclerosi multipla.
-Le possibili applicazioni del progetto potrebbero essere: la riabilitazione di persone operate agli arti superiori o che presentano la sclerosi multipla in modo da aiutarli muovere più fluidamente gli arti utilizzando un gioco che può anche divertire e non solo servire per la riabilitazione.
+Our project aims to strengthen the upper limbs of people who have motor problems or who are beginning to show the first symptoms of a form of multiple sclerosis.
+The possible applications of the project could be: the rehabilitation of people operated on the upper limbs or who have multiple sclerosis in order to help them move their limbs more smoothly using a game that can also be fun and not just serve for rehabilitation.
 
-4. ***Descrizione amichevole delle tecnologie applicate:***
+4. ***Friendly description of applied technologies:***
 
-Per creare questo videogioco, abbiamo utilizzato python come linguaggio di scrittura del codice e abbiamo dovuto importare delle librerie come pygame e opencv; pygame è una libreria progettata appunto per la scrittura di giochi mentre opencv è una libreria software che, tramite una videocamera, riconosce un colore e in base ai suoi movimenti, l'oggetto del nostro videogioco si sposterà a sua volta.
+To create this video game, we used python as the code writing language and we had to import libraries like pygame and opencv; pygame is a library designed specifically for writing games while opencv is a software library that, through a video camera, recognizes a color and based on its movements, the object of our video game will move in turn.
 
-5. ***Descrizione delle fasi di creazioni del progetto:***
+5. ***Description of the phases of creation of the project:***
 
 The first step in the creation of the video game was the creation of the groups, it may seem like a joke but in our opinion it is the most important step.
 After creating the working group, some professionals expert in computer science and medicine proposed some basic ideas following an explanation with which the project began.
@@ -37,5 +37,5 @@ it was a very nice experience, we would say productive, as we improved our codin
 We hope to have the opportunity to participate in a similar experience again. 
 special thanks from IPRINTFive
 
-Per collegarsi alla seconda pagina dove ci sono i nostri commenti e i punti su come far funzionare e poter giocare cliccare sul link qui di seguito:
-[Seconda Pagina](https://github.com/MarcoBertoglio/PCTO/wiki/Commento-e-installazione-del-gioco)
+To connect to the second page where there are our comments and the points on how to operate and be able to play click on the link below:
+[Second Page](https://github.com/MarcoBertoglio/PCTO/wiki/Commento-e-installazione-del-gioco)
