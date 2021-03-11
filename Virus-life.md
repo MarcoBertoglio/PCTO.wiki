@@ -21,7 +21,7 @@ Bertoglio and Galliano have provided for the creation from scratch of the code f
 3. ***Objectives of the project:***
 
 Our project aims to strengthen the upper limbs of people who have motor problems or who are beginning to show the first symptoms of a form of multiple sclerosis.
-The possible applications of the project could be: the rehabilitation of people operated on the upper limbs or who have multiple sclerosis in order to help them move their limbs more smoothly using a game that can also be fun and not just serve for rehabilitation.
+The possible applications of the project could be: the rehabilitation of people operated on the upper limbs or who have multiple sclerosis in order to help them move their limbs more smoothly using a game that can also be fun and not just serve for rehabilitation. For the rehabilitation of the upper limbs we used opencv using the method of drawing trajectories.
 
 4. ***Friendly description of the used technologies.***
 
