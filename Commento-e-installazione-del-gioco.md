@@ -1,1 +1,3 @@
-# Commento del gruppo
+# Commento del gruppo:
+
+Questo tipo di lavoro ha aiutato l'intero gruppo a inserirci nel contesto lavorativo aziendale, a confrontare le nostre idee senza che una sovrasti l'altra così da trovare un giusto compromesso. Abbiamo imparato a fare gruppo suddividendoci i lavori in base alle abilità di ognuno in modo da sfruttare in pieno il potenziale di ognuno. A volte queste suddivisioni lavorative non sono state rispettate per poter aiutare i nostri compagni in difficoltà. Il lavoro a gruppi è stato svolto in tranquillità e di conseguenza senza problemi. Quest'esperienza ci ha formato tanto e ci siamo divertiti nel fare videogiochi, speriamo che un giorno ci ricapiti la fortuna di riprovare a fare questo tipo di esperienza. Un ringraziamento speciale dai PRINTFive.
