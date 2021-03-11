@@ -36,3 +36,6 @@ graphics and the remaining three of the core code, and as we went along, we adde
 it was a very nice experience, we would say productive, as we improved our coding skills in just two weeks. 
 We hope to have the opportunity to participate in a similar experience again. 
 special thanks from IPRINTFive
+
+Per collegarsi alla seconda pagina dove ci sono i nostri commenti e i punti su come far funzionare e poter giocare cliccare sul link qui di seguito:
+[Seconda Pagina](https://github.com/MarcoBertoglio/PCTO/wiki/Commento-e-installazione-del-gioco)
