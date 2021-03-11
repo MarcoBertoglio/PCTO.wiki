@@ -16,6 +16,7 @@ Per l'implementazione di questo lavoro sono state utilizzate immagini senza copy
 
 -*Descrizione del team e dei ruoli:*
 
+Bertoglio e Galliano hanno provveduto alla creazione da zero del codice per la grafica, con l'iclusione delle varie immagini ed implementazione/perfezionamento con l'aiuto di Lleshaj, Roccaro e Gazzera, loro hanno lavorato di più rispetto a Bertoglio e Galliano (che hanno lavorato di più sulla grafica) su opencv e hanno studiato come funzionasse, cosa facesse e come integrarlo su pygame, in seguito anche Bertoglio e Galliano hanno dato il loro contributo ad analizzare comprendere opencv per la riuscita del progetto.
 
 -*Obbiettivi del progetto:*
 
