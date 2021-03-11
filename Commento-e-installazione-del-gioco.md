@@ -14,3 +14,6 @@ segni del maggiore import cv2: >>>import cv2. Per utilizzare la libreria opencv 
 4. In fine scaricare il codice con le immagini allegate e mettere il tutto in una sola cartella per facilitare l'apertura del gioco, se non fosse tutto dentro ad una cartella bisognerà scrivere il percorso relativo per ogni file utilizzato nel programma.
 
 5. Una volta fatti tutti questi punti eseguire il programma, giocarci e divertirsi.
+
+Per ritornare alla pagina iniziale premere sul link qui di seguito: 
+[Pagina iniziale](https://github.com/MarcoBertoglio/PCTO/wiki/Flying-virus)
