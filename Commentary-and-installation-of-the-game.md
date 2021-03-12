@@ -17,3 +17,5 @@ major signs import cv2: >>> import cv2. To use the opencv and cv2 library it wil
 
 To return to the home page, click on the link below:
 [First page](https://github.com/MarcoBertoglio/PCTO/wiki/Flying-virus)
+
+This project was created thanks to collaboration di IIT, Associazione Italiana Sclerosi Multipla, Università di Genova, Wondertech and their collaborators.
