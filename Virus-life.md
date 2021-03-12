@@ -5,6 +5,19 @@
 ### Team logo
 ![Logo della squadra](https://github.com/MarcoBertoglio/PCTO/blob/main/Log_della_squadra.jpeg)
 
+
+### Group members:
+**Bertoglio Marco** -> Team leader
+
+**Galliano Filippo**
+
+**Lleshaj Nicolò**
+
+**Roccaro Angelo**
+
+**Gazzera Samuele**
+
+
 1. ***Description of the project:***
 
 Our project involves an object that moves by moving a color that is detected by the PC camera, this object must pass between two obstacles (the scores will be counted based on how many seconds the player manages to pass without losing, the best time will be kept until it is beaten) if you touch the obstacle you will lose and the score made in that game and the record will be provided. Once you pass a certain score the speed will increase and consequently the difficulty as well. Once lost, there is a button that allows you to restart the game, to exit just press the "x" at the top right.. The object that undergoes the displacements is the icon of the Coronavirus that must pass through the obstacles that are the vials of the vaccine.
