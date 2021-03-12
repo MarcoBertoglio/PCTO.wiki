@@ -1,6 +1,8 @@
 # **Detailed presentation of the PCTO project**
 
 
+
+### Team logo
 ![Logo della squadra](https://github.com/MarcoBertoglio/PCTO/blob/main/Log_della_squadra.jpeg)
 
 1. ***Description of the project:***
